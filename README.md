@@ -1,6 +1,6 @@
 # Game-programming-creation-of-landscape
-# Name : Kamesh A
-# Reg.NO : 212225230123
+# Name : GOWTHAM M
+# Reg.NO : 212225100013
 
 ## 1. Creating a Landscape
 <img width="1917" height="1012" alt="Screenshot 2026-12-09 135046" src="https://github.com/user-attachments/assets/b849de22-0e8b-4543-b476-a744d417d28a" />
@@ -16,7 +16,7 @@ Steps:
 8. Click Import to create the landscape.
 
 ## 2. Sculpting the Landscape
-<img width="1917" height="1018" alt="Screenshot 2026-12-09 135219" src="https://github.com/user-attachments/assets/3977e625-141a-49dd-bb94-68214f894e06" />
+<img width="1920" height="1200" alt="Screenshot (454)" src="https://github.com/user-attachments/assets/679133e3-ba64-4488-a430-a13964dca901" />
 
 Steps:
 1. Open Landscape Mode.
@@ -28,7 +28,7 @@ Steps:
 7. Adjust the landscape until the required shape is obtained.
 
 ## 3. Applying Foliage
-<img width="1917" height="1011" alt="Screenshot 2026-12-09 135633" src="https://github.com/user-attachments/assets/c5217c22-d62a-4483-a022-1c350b7c6b9c" />
+**<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/631d4dfa-fde2-4daa-9242-60ebd4394d7e" />
 
 Steps:
 1. Select Foliage Mode from the Modes dropdown.
@@ -41,7 +41,7 @@ Steps:
 8. Distribute the trees across the landscape as required.
 
 ## 4. Using PCG (Procedural Content Generation)
-<img width="1917" height="1018" alt="Screenshot 2026-12-09 141426" src="https://github.com/user-attachments/assets/9a3d32d0-2fa2-4a06-806b-8d9a4706b7e7" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ec9b204a-8d5b-4e01-bfea-c355354b8616" />
 
 Steps:
 1. Select PCG Mode from the Modes dropdown.
@@ -61,4 +61,4 @@ Steps:
 3. Verify the PCG-generated objects.
 4. Save the Unreal Engine project.
 
-<img width="1917" height="983" alt="image" src="https://github.com/user-attachments/assets/cbaee295-98b0-40f1-96e0-c70b9404ab13" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/43cfb9ac-43aa-488e-a3c6-42c802650a40" />
